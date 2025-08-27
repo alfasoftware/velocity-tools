@@ -411,14 +411,14 @@ public class VelocityPageContext extends PageContext {
 
     @SuppressWarnings("deprecation")
     @Override
-    public javax.servlet.jsp.el.ExpressionEvaluator getExpressionEvaluator() {
+    public jakarta.servlet.jsp.el.ExpressionEvaluator getExpressionEvaluator() {
     	// Really, who cares?
     	throw new UnsupportedOperationException("This class works only with JSP 2.1");
     }
 
     @SuppressWarnings("deprecation")
     @Override
-    public javax.servlet.jsp.el.VariableResolver getVariableResolver() {
+    public jakarta.servlet.jsp.el.VariableResolver getVariableResolver() {
     	// Really, who cares?
     	throw new UnsupportedOperationException("This class works only with JSP 2.1");
     }
